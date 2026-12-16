@@ -12,7 +12,7 @@ We compare logistic regression (plain, L1, L2, Elastic Net), a regression tree, 
 - Main drivers of cancellation: non-refundable deposit, lead time, and average daily rate.
 - The profit-optimal threshold depends on what a walked guest costs, so the default of 0.5 is rarely best.
 
-For the full write-up (methods, results, discussion, limitations), see the project documentation: **[link to documentation file]**.
+For the full write-up (methods, results, discussion, limitations), see the project documentation: **[Project_Documentation](./Project_Documentation.md)**.
 
 ## Repository Structure
 
