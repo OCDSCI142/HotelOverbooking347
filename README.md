@@ -56,7 +56,7 @@ The raw file (119,390 rows, 32 columns) should be at `data/hotel_bookings.csv`.
   Open a notebook and choose **Run All**. The two notebooks are independent:
   - `PreprocessingAndBaselineModels.ipynb`: preprocessing, logistic regression,
   and regression tree
-  - `PreprocessingAndAdvancedModels.ipynb`: preprocessing (no nested CV), Random Forest, AdaBoost, XGBoost, and the profit analysis
+  - `PreprocessingAndAdvancedModels.ipynb`: preprocessing (no nested CV), Random Forest, AdaBoost, XGBoost, and the      profit analysis
     ```
 
 ## Models
